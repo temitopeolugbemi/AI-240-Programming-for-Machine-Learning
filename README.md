@@ -1,7 +1,6 @@
 # Final Project: Predicting Gasoline SUV Fuel Economy from Vehicle Specifications (2015–2025)
 
-**Student Name:** Temitope S. Olugbemi  
-**ctcLink ID:** 203862576  
+**Student Name:** Temitope S. Olugbemi
 **Instructor:** Dr. Uma Gajendragadkar  
 **Course:** AI 240 / AAI 240, Programming Machine Learning  
 
